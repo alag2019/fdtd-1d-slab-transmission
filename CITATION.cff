@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "1D FDTD transmission of dielectric slabs"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Png"
+        given-names: "C. E."
+    title: "Broadband Slow Light in One-Dimensional Logically Combined Photonic Crystals"
+    journal: "Nanoscale"
+    volume: 7
+    start: "1333"
+    year: 2015
+    doi: "10.1039/c4nr05810k"
